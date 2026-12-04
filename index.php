@@ -39,7 +39,7 @@ if (isset($_GET['msg'])) {
 <html>
 
     <head>
-        <title>1st PHP Form Practice</title>
+        <title>Student Form</title>
     </head>
 
     <body>
